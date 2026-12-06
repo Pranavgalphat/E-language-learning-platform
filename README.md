@@ -64,11 +64,17 @@ Netlify
 📁 Project Structure
 
 index.html      # Home
+
 about.html      # About
+
 service.html    # Courses
+
 blog.html       # Blog
+
 contact.html    # Contact
+
 style.css       # All styling
+
 image/          # Images
 
 ▶️ Run Locally
@@ -78,7 +84,10 @@ Then open index.html in your browser.
 That's it.
 
 👨‍💻 Author
+
 Pranav Galphat
 Aspiring Full-Stack Developer
+
 GitHub: https://github.com/Pranavgalphat
+
 LinkedIn: https://www.linkedin.com/in/pranav-galphat-033646332
